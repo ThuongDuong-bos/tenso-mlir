@@ -1,0 +1,20 @@
+# 2x3 tensors
+a = [[1, 2, 3], [4, 5, 6]]
+
+b = [[10, 10, 10], [1,  2,  3]]
+
+# Elementwise add: operator form and function form
+c = a + b
+print(c)
+print(add(a, b))
+
+# Elementwise multiply: operator form and function form
+d = a * b.T
+print(d)
+print(mul(a, b.T))
+
+# Dot product: (2x3) dot (3x2) -> (2x2)
+e = dot(a, b)
+f = dot(a, b.T.T)
+print(e)
+print(f)
